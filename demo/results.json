@@ -1,0 +1,332 @@
+{
+  "v2": {
+    "stress": {
+      "clean": {
+        "baseline": 0.9990740740740741,
+        "robust": 0.9962962962962963
+      },
+      "dropout": {
+        "baseline": 0.0,
+        "robust": 0.9842592592592593
+      },
+      "jump": {
+        "baseline": 0.9282407407407408,
+        "robust": 0.9884259259259259
+      },
+      "occlusion": {
+        "baseline": 0.9925925925925926,
+        "robust": 0.9912037037037038
+      },
+      "blur": {
+        "baseline": 0.9990740740740741,
+        "robust": 0.9962962962962963
+      },
+      "flip_unlabeled": {
+        "baseline": 0.6069444444444444,
+        "robust": 0.34074074074074073
+      },
+      "flip_with_handedness": {
+        "baseline": 0.9990740740740741,
+        "robust": 0.9962962962962963
+      }
+    },
+    "vocab32": {
+      "n_classes": 32,
+      "n_test": 1536,
+      "linear": 0.9993489583333334,
+      "mlp": 1.0
+    },
+    "nonmanual": {
+      "n_classes": 9,
+      "manual_only": 0.29814814814814816,
+      "manual_plus_face": 0.9944444444444445,
+      "manual_face_pose": 0.9907407407407407,
+      "chance": 0.1111111111111111,
+      "ceiling_manual_only": 0.3333333333333333
+    },
+    "twohand": {
+      "n_classes": 9,
+      "right_only": 0.3333333333333333,
+      "both_hands": 1.0,
+      "chance": 0.1111111111111111
+    },
+    "speed": {
+      "pair_ref_ms": 2.001576566666093,
+      "pair_fast_ms": 0.7365225333349675,
+      "pair_speedup": 2.7176039782557257,
+      "max_abs_diff_vs_reference": 4.440892098500626e-16,
+      "gesture_query": {
+        "fast_dtw_full_length": {
+          "acc": 1.0,
+          "ms_per_query": 77.67623615000048
+        },
+        "fast_dtw_resampled_20": {
+          "acc": 1.0,
+          "ms_per_query": 52.736012700000856
+        }
+      }
+    },
+    "onnx": {
+      "bytes": 79877,
+      "max_abs_prob_diff": 1.2597267866620854e-06,
+      "argmax_agreement": 1.0,
+      "mlp_accuracy": 0.9958333333333333,
+      "onnx_ms_per_frame": 0.009444853333206993,
+      "hidden": [
+        128,
+        64
+      ]
+    }
+  },
+  "data_note": "ALL RESULTS USE SYNTHETIC HAND LANDMARKS - not real people, not ISL.",
+  "env": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v1523-x86_64-with-glibc2.39",
+    "cpu_note": "sandbox CPU, desktop Python - NOT a phone"
+  },
+  "static": {
+    "acc_mean": 0.9988888888888889,
+    "acc_std": 0.001039349274103869,
+    "acc_min": 0.9972222222222222,
+    "f1_mean": 0.999163128790028
+  },
+  "static_run0": {
+    "seed": 0,
+    "n_train": 1440,
+    "n_test": 720,
+    "train_signers": 8,
+    "test_signers": 4,
+    "accuracy": 0.9986111111111111,
+    "reject_rate": 0.001388888888888884,
+    "accuracy_on_accepted": 1.0,
+    "macro_f1": 0.9993011879804333,
+    "confusion": [
+      [
+        80,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        80,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        80,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        80,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        79,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        0
+      ]
+    ],
+    "labels": [
+      "HS_FIST",
+      "HS_OPEN",
+      "HS_POINT",
+      "HS_PEACE",
+      "HS_THUMBS",
+      "HS_PINKY",
+      "HS_THREE",
+      "HS_CALL",
+      "HS_CLAW",
+      "UNKNOWN"
+    ]
+  },
+  "noise_sweep": [
+    {
+      "jitter_scale": 0.5,
+      "landmark_noise_sd": 0.004,
+      "acc_mean": 1.0,
+      "acc_std": 0.0
+    },
+    {
+      "jitter_scale": 1,
+      "landmark_noise_sd": 0.008,
+      "acc_mean": 0.9990740740740741,
+      "acc_std": 0.0006547285010986527
+    },
+    {
+      "jitter_scale": 2,
+      "landmark_noise_sd": 0.016,
+      "acc_mean": 0.9898148148148148,
+      "acc_std": 0.006245711834829627
+    },
+    {
+      "jitter_scale": 4,
+      "landmark_noise_sd": 0.032,
+      "acc_mean": 0.8736111111111112,
+      "acc_std": 0.04907844145485736
+    },
+    {
+      "jitter_scale": 6,
+      "landmark_noise_sd": 0.048,
+      "acc_mean": 0.6310185185185185,
+      "acc_std": 0.07388865682688893
+    },
+    {
+      "jitter_scale": 8,
+      "landmark_noise_sd": 0.064,
+      "acc_mean": 0.39444444444444443,
+      "acc_std": 0.03637722459363552
+    }
+  ],
+  "latency": {
+    "n": 300,
+    "mean_ms": 0.32631441999853905,
+    "p95_ms": 0.36285959997144346,
+    "max_ms": 0.468350999994982
+  },
+  "dynamic": {
+    "n_train": 120,
+    "n_test": 40,
+    "accuracy": 1.0,
+    "classes": [
+      "DYN_CIRCLE",
+      "DYN_HOLD",
+      "DYN_SWIPE",
+      "DYN_WAVE"
+    ],
+    "ms_per_query": 49.44460327500053
+  },
+  "stream": {
+    "plan": [
+      [
+        "HS_OPEN",
+        10
+      ],
+      [
+        "no-hand",
+        6
+      ],
+      [
+        "HS_FIST",
+        10
+      ],
+      [
+        "no-hand",
+        6
+      ],
+      [
+        "HS_PEACE",
+        10
+      ],
+      [
+        "no-hand",
+        6
+      ],
+      [
+        "HS_CLAW",
+        10
+      ]
+    ],
+    "log": [
+      "emitted HS_OPEN   accepted=True",
+      "emitted HS_FIST   accepted=True",
+      "emitted HS_PEACE  accepted=True",
+      "emitted HS_CLAW   accepted=False"
+    ],
+    "text": "[open palm]* [closed fist]* [two fingers]*",
+    "spoken": [
+      "[open palm]",
+      "[closed fist]",
+      "[two fingers]"
+    ],
+    "skipped": [
+      "HS_CLAW"
+    ],
+    "frames": 58,
+    "pipeline_ms_mean": 0.2629726896514214,
+    "pipeline_ms_p95": 0.41933340000070984
+  }
+}

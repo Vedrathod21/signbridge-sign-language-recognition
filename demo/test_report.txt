@@ -1,0 +1,48 @@
+test_missing_consent_flagged_and_not_trainable (test_core.TestGovernance.test_missing_consent_flagged_and_not_trainable) ... ok
+test_pending_not_trainable_and_json_roundtrip (test_core.TestGovernance.test_pending_not_trainable_and_json_roundtrip) ... ok
+test_signer_split_no_overlap (test_core.TestGovernance.test_signer_split_no_overlap) ... ok
+test_valid_manifest (test_core.TestGovernance.test_valid_manifest) ... ok
+test_validated_requires_validator_and_license_allowed (test_core.TestGovernance.test_validated_requires_validator_and_license_allowed) ... ok
+test_curl_proxy_orders_open_vs_fist (test_core.TestLandmarks.test_curl_proxy_orders_open_vs_fist) ... ok
+test_degenerate_hand_rejected (test_core.TestLandmarks.test_degenerate_hand_rejected) ... ok
+test_inplane_rotation_invariance_when_aligned (test_core.TestLandmarks.test_inplane_rotation_invariance_when_aligned) ... ok
+test_shape_validation (test_core.TestLandmarks.test_shape_validation) ... ok
+test_translation_and_scale_invariance (test_core.TestLandmarks.test_translation_and_scale_invariance) ... ok
+test_mediapipe_package_importable (test_core.TestMediaPipeAdapter.test_mediapipe_package_importable) ... ok
+test_missing_model_gives_clear_error (test_core.TestMediaPipeAdapter.test_missing_model_gives_clear_error) ... ok
+test_end_to_end_stream (test_core.TestSentencePipeline.test_end_to_end_stream) ... ok
+test_lenient_mode_marks_unvalidated (test_core.TestSentencePipeline.test_lenient_mode_marks_unvalidated) ... ok
+test_strict_mode_blocks_unvalidated (test_core.TestSentencePipeline.test_strict_mode_blocks_unvalidated) ... ok
+test_rejects_garbage_or_degenerate (test_core.TestStatic.test_rejects_garbage_or_degenerate) ... ok
+test_save_load_roundtrip (test_core.TestStatic.test_save_load_roundtrip) ... ok
+test_signer_independent_accuracy (test_core.TestStatic.test_signer_independent_accuracy) ... ok
+test_dtw_identity_and_symmetry (test_core.TestTemporal.test_dtw_identity_and_symmetry) ... ok
+test_dynamic_signer_independent (test_core.TestTemporal.test_dynamic_signer_independent) ... ok
+test_smoother_ignores_low_confidence (test_core.TestTemporal.test_smoother_ignores_low_confidence) ... ok
+test_smoother_suppresses_flicker_and_emits_once (test_core.TestTemporal.test_smoother_suppresses_flicker_and_emits_once) ... ok
+test_is_faster (test_v2.TestFastDTW.test_is_faster) ... ok
+test_matches_reference_exactly (test_v2.TestFastDTW.test_matches_reference_exactly) ... ok
+test_resample (test_v2.TestFastDTW.test_resample) ... ok
+test_face_dims_invariance_and_expression_signal (test_v2.TestMultimodal.test_face_dims_invariance_and_expression_signal) ... ok
+test_face_pose_validation (test_v2.TestMultimodal.test_face_pose_validation) ... ok
+test_nonmanual_cues_resolve_manual_ambiguity (test_v2.TestMultimodal.test_nonmanual_cues_resolve_manual_ambiguity) ... ok
+test_pose_invariance (test_v2.TestMultimodal.test_pose_invariance) ... ok
+test_two_hand_shape_and_presence (test_v2.TestMultimodal.test_two_hand_shape_and_presence) ... ok
+test_two_hands_resolve_ambiguity (test_v2.TestMultimodal.test_two_hands_resolve_ambiguity) ... ok
+test_dropout_baseline_fails_robust_works (test_v2.TestRobust.test_dropout_baseline_fails_robust_works) ... ok
+test_handedness_correction_is_exact (test_v2.TestRobust.test_handedness_correction_is_exact) ... ok
+test_imputer_leaves_clean_alone_and_fills_nan (test_v2.TestRobust.test_imputer_leaves_clean_alone_and_fills_nan) ... ok
+test_jump_robust_not_worse_and_clean_cost_small (test_v2.TestRobust.test_jump_robust_not_worse_and_clean_cost_small) ... ok
+test_unusable_anchor_returns_none (test_v2.TestRobust.test_unusable_anchor_returns_none) ... ok
+test_binary_vocab (test_v2.TestVocabAndOnnx.test_binary_vocab) ... ok
+test_mlp_signer_independent (test_v2.TestVocabAndOnnx.test_mlp_signer_independent) ... ok
+test_onnx_matches_sklearn_and_loads (test_v2.TestVocabAndOnnx.test_onnx_matches_sklearn_and_loads) ... /home/claude/cd_signbridge/cd_signbridge/neural.py:87: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpx6dg72to/m.onnx'>
+  open(path, "wb").write(data); return len(data)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_varint_encoding (test_v2.TestVocabAndOnnx.test_varint_encoding) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 7.826s
+
+OK

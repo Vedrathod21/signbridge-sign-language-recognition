@@ -1,0 +1,6 @@
+{
+  "HS_OPEN":  {"text": "[open palm]",    "validated": false, "validator": null, "region": null},
+  "HS_FIST":  {"text": "[closed fist]",  "validated": false, "validator": null, "region": null},
+  "HS_POINT": {"text": "[index point]",  "validated": false, "validator": null, "region": null},
+  "HS_PEACE": {"text": "[two fingers]",  "validated": false, "validator": null, "region": null}
+}

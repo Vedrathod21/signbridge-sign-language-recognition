@@ -1,0 +1,6 @@
+emitted HS_OPEN   accepted=True
+emitted HS_FIST   accepted=True
+emitted HS_PEACE  accepted=True
+emitted HS_CLAW   accepted=False
+TEXT: [open palm]* [closed fist]* [two fingers]*
+SKIPPED: [np.str_('HS_CLAW')]

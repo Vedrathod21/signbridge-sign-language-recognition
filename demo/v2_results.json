@@ -1,0 +1,79 @@
+{
+  "stress": {
+    "clean": {
+      "baseline": 0.9990740740740741,
+      "robust": 0.9962962962962963
+    },
+    "dropout": {
+      "baseline": 0.0,
+      "robust": 0.9842592592592593
+    },
+    "jump": {
+      "baseline": 0.9282407407407408,
+      "robust": 0.9884259259259259
+    },
+    "occlusion": {
+      "baseline": 0.9925925925925926,
+      "robust": 0.9912037037037038
+    },
+    "blur": {
+      "baseline": 0.9990740740740741,
+      "robust": 0.9962962962962963
+    },
+    "flip_unlabeled": {
+      "baseline": 0.6069444444444444,
+      "robust": 0.34074074074074073
+    },
+    "flip_with_handedness": {
+      "baseline": 0.9990740740740741,
+      "robust": 0.9962962962962963
+    }
+  },
+  "vocab32": {
+    "n_classes": 32,
+    "n_test": 1536,
+    "linear": 0.9993489583333334,
+    "mlp": 1.0
+  },
+  "nonmanual": {
+    "n_classes": 9,
+    "manual_only": 0.29814814814814816,
+    "manual_plus_face": 0.9944444444444445,
+    "manual_face_pose": 0.9907407407407407,
+    "chance": 0.1111111111111111,
+    "ceiling_manual_only": 0.3333333333333333
+  },
+  "twohand": {
+    "n_classes": 9,
+    "right_only": 0.3333333333333333,
+    "both_hands": 1.0,
+    "chance": 0.1111111111111111
+  },
+  "speed": {
+    "pair_ref_ms": 2.001576566666093,
+    "pair_fast_ms": 0.7365225333349675,
+    "pair_speedup": 2.7176039782557257,
+    "max_abs_diff_vs_reference": 4.440892098500626e-16,
+    "gesture_query": {
+      "fast_dtw_full_length": {
+        "acc": 1.0,
+        "ms_per_query": 77.67623615000048
+      },
+      "fast_dtw_resampled_20": {
+        "acc": 1.0,
+        "ms_per_query": 52.736012700000856
+      }
+    }
+  },
+  "onnx": {
+    "bytes": 79877,
+    "max_abs_prob_diff": 1.2597267866620854e-06,
+    "argmax_agreement": 1.0,
+    "mlp_accuracy": 0.9958333333333333,
+    "onnx_ms_per_frame": 0.009444853333206993,
+    "hidden": [
+      128,
+      64
+    ]
+  }
+}
