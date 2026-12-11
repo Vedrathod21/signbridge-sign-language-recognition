@@ -1,8 +1,0 @@
-numpy
-scipy
-scikit-learn
-joblib
-matplotlib
-# optional, live camera path only (also needs the hand_landmarker.task model file):
-# mediapipe
-# opencv-python

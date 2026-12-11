@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --cd-canvas: #F4F3EF;
+  --cd-surface: #FFFFFF;
+  --cd-surface-alt: #EAE8E1;
+  --cd-ink: #080F1D;
+  --cd-ink-muted: #556070;
+  --cd-accent: #9A7B3F;
+  --cd-border: #D5D2C8;
+  --cd-blue: #315D91;
+  --cd-violet: #6550A0;
+  --cd-success: #15803D;
+  --cd-warn: #B45309;
+  --cd-danger: #B91C1C;
+}
+
+.dark {
+  --cd-canvas: #030509;
+  --cd-surface: #0D1524;
+  --cd-surface-alt: #131D30;
+  --cd-ink: #F4F3EF;
+  --cd-ink-muted: #929CAB;
+  --cd-accent: #C8A96B;
+  --cd-border: #252F3D;
+  --cd-blue: #4E7FB8;
+  --cd-violet: #8470BF;
+  --cd-success: #4ADE80;
+  --cd-warn: #FBBF24;
+  --cd-danger: #F87171;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cd-canvas);
+  color: var(--cd-ink);
+  font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
